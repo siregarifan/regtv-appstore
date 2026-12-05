@@ -390,6 +390,137 @@
                      "rating":  0,
                      "downloads":  "",
                      "updated":  "2026-12-04"
+                 },
+                 {
+                     "id":  "com.mod.dramabox",
+                     "name":  "DramaBox",
+                     "packageName":  "com.mod.dramabox",
+                     "developer":  "",
+                     "version":  "1.9",
+                     "versionCode":  8,
+                     "category":  "Lainnya",
+                     "platform":  "universal",
+                     "featured":  false,
+                     "shortDescription":  "APK siap dipasang dari server toko.",
+                     "description":  "Diimpor otomatis dari file APK (versi 1.9, version code 8).",
+                     "whatsNew":  "",
+                     "icon":  "https://raw.githubusercontent.com/siregarifan/regtv-appstore/main/images/com.mod.dramabox-icon.webp",
+                     "banner":  "",
+                     "screenshots":  [
+
+                                     ],
+                     "apkUrls":  [
+                                     "https://github.com/siregarifan/regtv-appstore/releases/download/katalog/Movie_Box_7.1.8_Vip_6Desember_(SFILE.MOBI).apk"
+                                 ],
+                     "sizeBytes":  17732723,
+                     "rating":  0,
+                     "downloads":  "",
+                     "updated":  "2026-12-05"
+                 },
+                 {
+                     "id":  "com.iptv.bahari",
+                     "name":  "BAHARI TV",
+                     "packageName":  "com.iptv.bahari",
+                     "developer":  "",
+                     "version":  "1.0",
+                     "versionCode":  1,
+                     "category":  "Lainnya",
+                     "platform":  "universal",
+                     "featured":  false,
+                     "shortDescription":  "APK siap dipasang dari server toko.",
+                     "description":  "Diimpor otomatis dari file APK (versi 1.0, version code 1).",
+                     "whatsNew":  "",
+                     "icon":  "https://raw.githubusercontent.com/siregarifan/regtv-appstore/main/images/com.iptv.bahari-icon.png",
+                     "banner":  "",
+                     "screenshots":  [
+
+                                     ],
+                     "apkUrls":  [
+                                     "https://github.com/siregarifan/regtv-appstore/releases/download/katalog/BAHARI_TV_v1.0_(SFILE.MOBI).apk"
+                                 ],
+                     "sizeBytes":  17954962,
+                     "rating":  0,
+                     "downloads":  "",
+                     "updated":  "2026-12-05"
+                 },
+                 {
+                     "id":  "com.icnplay.id",
+                     "name":  "iCN Play",
+                     "packageName":  "com.icnplay.id",
+                     "developer":  "",
+                     "version":  "1.1",
+                     "versionCode":  17,
+                     "category":  "Lainnya",
+                     "platform":  "universal",
+                     "featured":  false,
+                     "shortDescription":  "APK siap dipasang dari server toko.",
+                     "description":  "Diimpor otomatis dari file APK (versi 1.1, version code 17).",
+                     "whatsNew":  "",
+                     "icon":  "https://raw.githubusercontent.com/siregarifan/regtv-appstore/main/images/com.icnplay.id-icon.png",
+                     "banner":  "",
+                     "screenshots":  [
+
+                                     ],
+                     "apkUrls":  [
+                                     "https://github.com/siregarifan/regtv-appstore/releases/download/katalog/iCN_PlayTV_v1.1_(SFILE.MOBI).apk"
+                                 ],
+                     "sizeBytes":  8391998,
+                     "rating":  0,
+                     "downloads":  "",
+                     "updated":  "2026-12-05"
+                 },
+                 {
+                     "id":  "com.sru.gentv",
+                     "name":  "GenzTV",
+                     "packageName":  "com.sru.gentv",
+                     "developer":  "",
+                     "version":  "2.4.1.8493-PRO",
+                     "versionCode":  204018493,
+                     "category":  "Lainnya",
+                     "platform":  "universal",
+                     "featured":  false,
+                     "shortDescription":  "APK siap dipasang dari server toko.",
+                     "description":  "Diimpor otomatis dari file APK (versi 2.4.1.8493-PRO, version code 204018493).",
+                     "whatsNew":  "",
+                     "icon":  "",
+                     "banner":  "",
+                     "screenshots":  [
+
+                                     ],
+                     "apkUrls":  [
+                                     "https://github.com/siregarifan/regtv-appstore/releases/download/katalog/GENZTV_v2.4.1.8493_PRO_(SFILE.MOBI).apk"
+                                 ],
+                     "sizeBytes":  45217229,
+                     "rating":  0,
+                     "downloads":  "",
+                     "updated":  "2026-12-05"
+                 },
+                 {
+                     "id":  "com.aistudio.cinepulse.kxmrvq",
+                     "name":  "Cinedor",
+                     "packageName":  "com.aistudio.cinepulse.kxmrvq",
+                     "developer":  "",
+                     "version":  "1.0.60",
+                     "versionCode":  60,
+                     "category":  "Lainnya",
+                     "platform":  "universal",
+                     "featured":  false,
+                     "shortDescription":  "APK siap dipasang dari server toko.",
+                     "description":  "Diimpor otomatis dari file APK (versi 1.0.60, version code 60).",
+                     "whatsNew":  "",
+                     "icon":  "",
+                     "banner":  "",
+                     "screenshots":  [
+
+                                     ],
+                     "apkUrls":  [
+                                     "https://github.com/siregarifan/regtv-appstore/releases/download/katalog/CDenorTV_(SFILE.MOBI).apk",
+                                     "https://github.com/siregarifan/regtv-appstore/releases/download/katalog/CinedorTV_movie_dan_sports_v1.0.60_(SFILE.MOBI).apk"
+                                 ],
+                     "sizeBytes":  17682723,
+                     "rating":  0,
+                     "downloads":  "",
+                     "updated":  "2026-12-05"
                  }
              ]
 }
