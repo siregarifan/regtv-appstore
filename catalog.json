@@ -1,0 +1,395 @@
+{
+    "name":  "RegTV APPStore",
+    "apps":  [
+                 {
+                     "id":  "com.community.oneroom",
+                     "name":  "MovieBox+",
+                     "packageName":  "com.community.oneroom",
+                     "developer":  "RegTV",
+                     "version":  "4.0.03.1028.03",
+                     "versionCode":  52120136,
+                     "category":  "hiburan",
+                     "platform":  "universal",
+                     "featured":  false,
+                     "shortDescription":  "APK siap dipasang dari server toko.",
+                     "description":  "Diimpor otomatis dari file APK (versi 4.0.03.1028.03, version code 52120136).",
+                     "whatsNew":  "",
+                     "icon":  "",
+                     "banner":  "",
+                     "screenshots":  [
+
+                                     ],
+                     "apkUrls":  [
+                                     "https://github.com/siregarifan/regtv-appstore/releases/download/katalog/94FBR-MovieBox-_v4.0.03.1028.03.apk"
+                                 ],
+                     "sizeBytes":  67388736,
+                     "rating":  0,
+                     "downloads":  "",
+                     "updated":  "2026-12-04"
+                 },
+                 {
+                     "id":  "com.luthpunk.aurastream",
+                     "name":  "Aura TV",
+                     "packageName":  "com.luthpunk.aurastream",
+                     "developer":  "",
+                     "version":  "1.2.7",
+                     "versionCode":  99,
+                     "category":  "Lainnya",
+                     "platform":  "universal",
+                     "featured":  true,
+                     "shortDescription":  "APK siap dipasang dari server toko.",
+                     "description":  "Diimpor otomatis dari file APK (versi 1.2.7, version code 99).",
+                     "whatsNew":  "",
+                     "icon":  "",
+                     "banner":  "",
+                     "screenshots":  [
+
+                                     ],
+                     "apkUrls":  [
+                                     "https://github.com/siregarifan/regtv-appstore/releases/download/katalog/aura-tv-v1.2.7-terbaru.apk"
+                                 ],
+                     "sizeBytes":  7547241,
+                     "rating":  0,
+                     "downloads":  "",
+                     "updated":  "2026-12-04"
+                 },
+                 {
+                     "id":  "com.fornax.vortex",
+                     "name":  "LOKTV",
+                     "packageName":  "com.fornax.vortex",
+                     "developer":  "",
+                     "version":  "1.0.0",
+                     "versionCode":  1,
+                     "category":  "Lainnya",
+                     "platform":  "universal",
+                     "featured":  false,
+                     "shortDescription":  "APK siap dipasang dari server toko.",
+                     "description":  "Diimpor otomatis dari file APK (versi 1.0.0, version code 1).",
+                     "whatsNew":  "",
+                     "icon":  "https://raw.githubusercontent.com/siregarifan/regtv-appstore/main/images/com.fornax.vortex-icon.png",
+                     "banner":  "",
+                     "screenshots":  [
+
+                                     ],
+                     "apkUrls":  [
+                                     "https://github.com/siregarifan/regtv-appstore/releases/download/katalog/base.apk"
+                                 ],
+                     "sizeBytes":  15423882,
+                     "rating":  0,
+                     "downloads":  "",
+                     "updated":  "2026-12-04"
+                 },
+                 {
+                     "id":  "com.bonetv.iptv",
+                     "name":  "BONE TV",
+                     "packageName":  "com.bonetv.iptv",
+                     "developer":  "",
+                     "version":  "3.2",
+                     "versionCode":  32,
+                     "category":  "Lainnya",
+                     "platform":  "universal",
+                     "featured":  false,
+                     "shortDescription":  "APK siap dipasang dari server toko.",
+                     "description":  "Diimpor otomatis dari file APK (versi 3.2, version code 32).",
+                     "whatsNew":  "",
+                     "icon":  "",
+                     "banner":  "",
+                     "screenshots":  [
+
+                                     ],
+                     "apkUrls":  [
+                                     "https://github.com/siregarifan/regtv-appstore/releases/download/katalog/bone-tv-v.3.2-terbaru-i-live-event-bola-i-moto-gp-i-siaran-lokal-digital-i-premium.apk"
+                                 ],
+                     "sizeBytes":  11723629,
+                     "rating":  0,
+                     "downloads":  "",
+                     "updated":  "2026-12-04"
+                 },
+                 {
+                     "id":  "com.cineflow.app",
+                     "name":  "CineFlow",
+                     "packageName":  "com.cineflow.app",
+                     "developer":  "",
+                     "version":  "0.3.0",
+                     "versionCode":  14,
+                     "category":  "Lainnya",
+                     "platform":  "universal",
+                     "featured":  false,
+                     "shortDescription":  "APK siap dipasang dari server toko.",
+                     "description":  "Diimpor otomatis dari file APK (versi 0.3.0, version code 14).",
+                     "whatsNew":  "",
+                     "icon":  "https://raw.githubusercontent.com/siregarifan/regtv-appstore/main/images/com.cineflow.app-icon.png",
+                     "banner":  "",
+                     "screenshots":  [
+
+                                     ],
+                     "apkUrls":  [
+                                     "https://github.com/siregarifan/regtv-appstore/releases/download/katalog/cineflow-v0.3.0-movie-plus-tv-awb_1927.apk"
+                                 ],
+                     "sizeBytes":  21956262,
+                     "rating":  0,
+                     "downloads":  "",
+                     "updated":  "2026-12-04"
+                 },
+                 {
+                     "id":  "com.dopaminetv",
+                     "name":  "Dopamine TV",
+                     "packageName":  "com.dopaminetv",
+                     "developer":  "",
+                     "version":  "1.0.9",
+                     "versionCode":  13,
+                     "category":  "Lainnya",
+                     "platform":  "universal",
+                     "featured":  false,
+                     "shortDescription":  "APK siap dipasang dari server toko.",
+                     "description":  "Diimpor otomatis dari file APK (versi 1.0.9, version code 13).",
+                     "whatsNew":  "",
+                     "icon":  "https://raw.githubusercontent.com/siregarifan/regtv-appstore/main/images/com.dopaminetv-icon.png",
+                     "banner":  "",
+                     "screenshots":  [
+
+                                     ],
+                     "apkUrls":  [
+                                     "https://github.com/siregarifan/regtv-appstore/releases/download/katalog/dopaminetv-v1.0.9-build-13.apk"
+                                 ],
+                     "sizeBytes":  9240715,
+                     "rating":  0,
+                     "downloads":  "",
+                     "updated":  "2026-12-04"
+                 },
+                 {
+                     "id":  "com.bayustecu.stecustream",
+                     "name":  "CloudStream MOD V5: AP",
+                     "packageName":  "com.bayustecu.stecustream",
+                     "developer":  "",
+                     "version":  "4.8.0",
+                     "versionCode":  68,
+                     "category":  "Lainnya",
+                     "platform":  "universal",
+                     "featured":  false,
+                     "shortDescription":  "APK siap dipasang dari server toko.",
+                     "description":  "Diimpor otomatis dari file APK (versi 4.8.0, version code 68).",
+                     "whatsNew":  "",
+                     "icon":  "",
+                     "banner":  "",
+                     "screenshots":  [
+
+                                     ],
+                     "apkUrls":  [
+                                     "https://github.com/siregarifan/regtv-appstore/releases/download/katalog/CloudStream_MOD_V5__AP_4.8.0_(com.bayustecu.stecustream).apk"
+                                 ],
+                     "sizeBytes":  80649523,
+                     "rating":  0,
+                     "downloads":  "",
+                     "updated":  "2026-12-04"
+                 },
+                 {
+                     "id":  "bayustecu.gvision.v3",
+                     "name":  "Gvision TV V3",
+                     "packageName":  "bayustecu.gvision.v3",
+                     "developer":  "",
+                     "version":  "3",
+                     "versionCode":  83,
+                     "category":  "Lainnya",
+                     "platform":  "universal",
+                     "featured":  false,
+                     "shortDescription":  "APK siap dipasang dari server toko.",
+                     "description":  "Diimpor otomatis dari file APK (versi 3, version code 83).",
+                     "whatsNew":  "",
+                     "icon":  "",
+                     "banner":  "",
+                     "screenshots":  [
+
+                                     ],
+                     "apkUrls":  [
+                                     "https://github.com/siregarifan/regtv-appstore/releases/download/katalog/Gvision_TV_V3_Bayu_Stecu-03_NEW_(Live_Bola)_(SFILE.MOBI).apk"
+                                 ],
+                     "sizeBytes":  21960111,
+                     "rating":  0,
+                     "downloads":  "",
+                     "updated":  "2026-12-04"
+                 },
+                 {
+                     "id":  "com.ion.tv",
+                     "name":  "ion tv",
+                     "packageName":  "com.ion.tv",
+                     "developer":  "",
+                     "version":  "1.1.11",
+                     "versionCode":  22,
+                     "category":  "Lainnya",
+                     "platform":  "universal",
+                     "featured":  false,
+                     "shortDescription":  "APK siap dipasang dari server toko.",
+                     "description":  "Diimpor otomatis dari file APK (versi 1.1.11, version code 22).",
+                     "whatsNew":  "",
+                     "icon":  "",
+                     "banner":  "",
+                     "screenshots":  [
+
+                                     ],
+                     "apkUrls":  [
+                                     "https://github.com/siregarifan/regtv-appstore/releases/download/katalog/ion-tv-new-no-ads-v1.1.14.apk"
+                                 ],
+                     "sizeBytes":  9579447,
+                     "rating":  0,
+                     "downloads":  "",
+                     "updated":  "2026-12-04"
+                 },
+                 {
+                     "id":  "film.oneforall",
+                     "name":  "FILM ONE FOR ALL",
+                     "packageName":  "film.oneforall",
+                     "developer":  "",
+                     "version":  "1.0",
+                     "versionCode":  1,
+                     "category":  "Lainnya",
+                     "platform":  "universal",
+                     "featured":  false,
+                     "shortDescription":  "APK siap dipasang dari server toko.",
+                     "description":  "Diimpor otomatis dari file APK (versi 1.0, version code 1).",
+                     "whatsNew":  "",
+                     "icon":  "https://raw.githubusercontent.com/siregarifan/regtv-appstore/main/images/film.oneforall-icon.png",
+                     "banner":  "",
+                     "screenshots":  [
+
+                                     ],
+                     "apkUrls":  [
+                                     "https://github.com/siregarifan/regtv-appstore/releases/download/katalog/lk21-noads.apk"
+                                 ],
+                     "sizeBytes":  4883475,
+                     "rating":  0,
+                     "downloads":  "",
+                     "updated":  "2026-12-04"
+                 },
+                 {
+                     "id":  "com.community.mbox.tv",
+                     "name":  "MovieBoxTV",
+                     "packageName":  "com.community.mbox.tv",
+                     "developer":  "",
+                     "version":  "1.1.10.0901.03",
+                     "versionCode":  50040016,
+                     "category":  "Lainnya",
+                     "platform":  "universal",
+                     "featured":  false,
+                     "shortDescription":  "APK siap dipasang dari server toko.",
+                     "description":  "Diimpor otomatis dari file APK (versi 1.1.10.0901.03, version code 50040016).",
+                     "whatsNew":  "",
+                     "icon":  "",
+                     "banner":  "",
+                     "screenshots":  [
+
+                                     ],
+                     "apkUrls":  [
+                                     "https://github.com/siregarifan/regtv-appstore/releases/download/katalog/MovieBoxTV_Premium_v1.1.10.0901.03_(SFILE.MOBI).apk"
+                                 ],
+                     "sizeBytes":  41745780,
+                     "rating":  0,
+                     "downloads":  "",
+                     "updated":  "2026-12-04"
+                 },
+                 {
+                     "id":  "com.rblive.app",
+                     "name":  "RBTV+",
+                     "packageName":  "com.rblive.app",
+                     "developer":  "",
+                     "version":  "3.0.324",
+                     "versionCode":  324,
+                     "category":  "Lainnya",
+                     "platform":  "universal",
+                     "featured":  false,
+                     "shortDescription":  "APK siap dipasang dari server toko.",
+                     "description":  "Diimpor otomatis dari file APK (versi 3.0.324, version code 324).",
+                     "whatsNew":  "",
+                     "icon":  "https://raw.githubusercontent.com/siregarifan/regtv-appstore/main/images/com.rblive.app-icon.png",
+                     "banner":  "",
+                     "screenshots":  [
+
+                                     ],
+                     "apkUrls":  [
+                                     "https://github.com/siregarifan/regtv-appstore/releases/download/katalog/RBTV%2B_3.0.324.apk"
+                                 ],
+                     "sizeBytes":  15477851,
+                     "rating":  0,
+                     "downloads":  "",
+                     "updated":  "2026-12-04"
+                 },
+                 {
+                     "id":  "org.streaming.lk21official",
+                     "name":  "Lk21",
+                     "packageName":  "org.streaming.lk21official",
+                     "developer":  "",
+                     "version":  "2.0",
+                     "versionCode":  2,
+                     "category":  "Lainnya",
+                     "platform":  "universal",
+                     "featured":  false,
+                     "shortDescription":  "APK siap dipasang dari server toko.",
+                     "description":  "Diimpor otomatis dari file APK (versi 2.0, version code 2).",
+                     "whatsNew":  "",
+                     "icon":  "",
+                     "banner":  "",
+                     "screenshots":  [
+
+                                     ],
+                     "apkUrls":  [
+                                     "https://github.com/siregarifan/regtv-appstore/releases/download/katalog/Lk21_2.0_(org.streaming.lk21official).apk"
+                                 ],
+                     "sizeBytes":  4728277,
+                     "rating":  0,
+                     "downloads":  "",
+                     "updated":  "2026-12-04"
+                 },
+                 {
+                     "id":  "io.gh.reisxd.tizentube.cobalt",
+                     "name":  "TizenTube",
+                     "packageName":  "io.gh.reisxd.tizentube.cobalt",
+                     "developer":  "",
+                     "version":  "2.0.3",
+                     "versionCode":  203,
+                     "category":  "Lainnya",
+                     "platform":  "universal",
+                     "featured":  false,
+                     "shortDescription":  "APK siap dipasang dari server toko.",
+                     "description":  "Diimpor otomatis dari file APK (versi 2.0.3, version code 203).",
+                     "whatsNew":  "",
+                     "icon":  "",
+                     "banner":  "",
+                     "screenshots":  [
+
+                                     ],
+                     "apkUrls":  [
+                                     "https://github.com/siregarifan/regtv-appstore/releases/download/katalog/TizenYoutube.apk"
+                                 ],
+                     "sizeBytes":  80570825,
+                     "rating":  0,
+                     "downloads":  "",
+                     "updated":  "2026-12-04"
+                 },
+                 {
+                     "id":  "com.example.tvstreamindonesia",
+                     "name":  "TvstreamIndonesia",
+                     "packageName":  "com.example.tvstreamindonesia",
+                     "developer":  "",
+                     "version":  "5.5",
+                     "versionCode":  55,
+                     "category":  "Lainnya",
+                     "platform":  "universal",
+                     "featured":  false,
+                     "shortDescription":  "APK siap dipasang dari server toko.",
+                     "description":  "Diimpor otomatis dari file APK (versi 5.5, version code 55).",
+                     "whatsNew":  "",
+                     "icon":  "",
+                     "banner":  "",
+                     "screenshots":  [
+
+                                     ],
+                     "apkUrls":  [
+                                     "https://github.com/siregarifan/regtv-appstore/releases/download/katalog/TVSTREAM_INDONESIA_versi_6_terbaru_(SFILE.MOBI).apk"
+                                 ],
+                     "sizeBytes":  16915398,
+                     "rating":  0,
+                     "downloads":  "",
+                     "updated":  "2026-12-04"
+                 }
+             ]
+}
