@@ -25,7 +25,7 @@
                      "sizeBytes":  67388736,
                      "rating":  0,
                      "downloads":  "",
-                     "updated":  "2026-12-04"
+                     "updated":  "2026-12-06"
                  },
                  {
                      "id":  "com.luthpunk.aurastream",
@@ -259,7 +259,7 @@
                      "sizeBytes":  41745780,
                      "rating":  0,
                      "downloads":  "",
-                     "updated":  "2026-12-04"
+                     "updated":  "2026-12-06"
                  },
                  {
                      "id":  "com.rblive.app",
@@ -414,6 +414,32 @@
                                      "https://github.com/siregarifan/regtv-appstore/releases/download/katalog/YouTube_Premium_v21.49.124_-_androforever.com.apk"
                                  ],
                      "sizeBytes":  144000517,
+                     "rating":  0,
+                     "downloads":  "",
+                     "updated":  "2026-12-06"
+                 },
+                 {
+                     "id":  "com.adixtream.app",
+                     "name":  "AdiXtream",
+                     "packageName":  "com.adixtream.app",
+                     "developer":  "",
+                     "version":  "4.8.3",
+                     "versionCode":  90,
+                     "category":  "Lainnya",
+                     "platform":  "universal",
+                     "featured":  false,
+                     "shortDescription":  "APK siap dipasang dari server toko.",
+                     "description":  "Diimpor otomatis dari file APK (versi 4.8.3, version code 90).",
+                     "whatsNew":  "",
+                     "icon":  "https://raw.githubusercontent.com/siregarifan/regtv-appstore/main/images/com.adixtream.app-icon.png",
+                     "banner":  "",
+                     "screenshots":  [
+
+                                     ],
+                     "apkUrls":  [
+                                     "https://github.com/siregarifan/regtv-appstore/releases/download/katalog/AdiXtream-5.2.0_(SFILE.MOBI).apk"
+                                 ],
+                     "sizeBytes":  73720188,
                      "rating":  0,
                      "downloads":  "",
                      "updated":  "2026-12-06"
