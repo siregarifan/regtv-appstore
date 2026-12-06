@@ -443,6 +443,32 @@
                      "rating":  0,
                      "downloads":  "",
                      "updated":  "2026-12-06"
+                 },
+                 {
+                     "id":  "com.example.tvstreamindonesia",
+                     "name":  "TvstreamIndonesia",
+                     "packageName":  "com.example.tvstreamindonesia",
+                     "developer":  "",
+                     "version":  "5.5",
+                     "versionCode":  55,
+                     "category":  "Lainnya",
+                     "platform":  "universal",
+                     "featured":  false,
+                     "shortDescription":  "APK siap dipasang dari server toko.",
+                     "description":  "Diimpor otomatis dari file APK (versi 5.5, version code 55).",
+                     "whatsNew":  "",
+                     "icon":  "",
+                     "banner":  "",
+                     "screenshots":  [
+
+                                     ],
+                     "apkUrls":  [
+                                     "https://github.com/siregarifan/regtv-appstore/releases/download/katalog/TVSTREAM_INDONESIA_versi_6_terbaru_(SFILE.MOBI).apk"
+                                 ],
+                     "sizeBytes":  16915398,
+                     "rating":  0,
+                     "downloads":  "",
+                     "updated":  "2026-12-06"
                  }
              ]
 }
