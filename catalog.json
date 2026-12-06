@@ -393,58 +393,6 @@
                      "updated":  "2026-12-06"
                  },
                  {
-                     "id":  "com.streamflixreborn.streamflix",
-                     "name":  "Streamflix",
-                     "packageName":  "com.streamflixreborn.streamflix",
-                     "developer":  "",
-                     "version":  "1.7.256",
-                     "versionCode":  185,
-                     "category":  "Lainnya",
-                     "platform":  "universal",
-                     "featured":  false,
-                     "shortDescription":  "APK siap dipasang dari server toko.",
-                     "description":  "Diimpor otomatis dari file APK (versi 1.7.256, version code 185).",
-                     "whatsNew":  "",
-                     "icon":  "",
-                     "banner":  "",
-                     "screenshots":  [
-
-                                     ],
-                     "apkUrls":  [
-                                     "https://github.com/siregarifan/regtv-appstore/releases/download/katalog/Streamflix_Premium_v1.7.256_-_androforever.com.apk"
-                                 ],
-                     "sizeBytes":  34558311,
-                     "rating":  0,
-                     "downloads":  "",
-                     "updated":  "2026-12-06"
-                 },
-                 {
-                     "id":  "com.android.buzomob",
-                     "name":  "Buzo",
-                     "packageName":  "com.android.buzomob",
-                     "developer":  "",
-                     "version":  "1.0.6",
-                     "versionCode":  10006,
-                     "category":  "Lainnya",
-                     "platform":  "universal",
-                     "featured":  false,
-                     "shortDescription":  "APK siap dipasang dari server toko.",
-                     "description":  "Diimpor otomatis dari file APK (versi 1.0.6, version code 10006).",
-                     "whatsNew":  "",
-                     "icon":  "https://raw.githubusercontent.com/siregarifan/regtv-appstore/main/images/com.android.buzomob-icon.png",
-                     "banner":  "",
-                     "screenshots":  [
-
-                                     ],
-                     "apkUrls":  [
-                                     "https://github.com/siregarifan/regtv-appstore/releases/download/katalog/buzo_mob_J-aner1_(1).apk"
-                                 ],
-                     "sizeBytes":  23731485,
-                     "rating":  0,
-                     "downloads":  "",
-                     "updated":  "2026-12-06"
-                 },
-                 {
                      "id":  "com.android.youtube.premium",
                      "name":  "YouTube Premium",
                      "packageName":  "com.android.youtube.premium",
