@@ -236,32 +236,6 @@
                      "updated":  "2026-12-04"
                  },
                  {
-                     "id":  "com.community.mbox.tv",
-                     "name":  "MovieBoxTV",
-                     "packageName":  "com.community.mbox.tv",
-                     "developer":  "",
-                     "version":  "1.1.10.0901.03",
-                     "versionCode":  50040016,
-                     "category":  "Lainnya",
-                     "platform":  "universal",
-                     "featured":  false,
-                     "shortDescription":  "APK siap dipasang dari server toko.",
-                     "description":  "Diimpor otomatis dari file APK (versi 1.1.10.0901.03, version code 50040016).",
-                     "whatsNew":  "",
-                     "icon":  "",
-                     "banner":  "",
-                     "screenshots":  [
-
-                                     ],
-                     "apkUrls":  [
-                                     "https://github.com/siregarifan/regtv-appstore/releases/download/katalog/MovieBoxTV_Premium_v1.1.10.0901.03_(SFILE.MOBI).apk"
-                                 ],
-                     "sizeBytes":  41745780,
-                     "rating":  0,
-                     "downloads":  "",
-                     "updated":  "2026-12-06"
-                 },
-                 {
                      "id":  "com.rblive.app",
                      "name":  "RBTV+",
                      "packageName":  "com.rblive.app",
@@ -358,13 +332,12 @@
 
                                      ],
                      "apkUrls":  [
-                                     "https://github.com/siregarifan/regtv-appstore/releases/download/katalog/CDenorTV_(SFILE.MOBI).apk",
                                      "https://github.com/siregarifan/regtv-appstore/releases/download/katalog/CinedorTV_movie_dan_sports_v1.0.60_(SFILE.MOBI).apk"
                                  ],
                      "sizeBytes":  17682723,
                      "rating":  0,
                      "downloads":  "",
-                     "updated":  "2026-12-05"
+                     "updated":  "2026-12-07"
                  },
                  {
                      "id":  "com.lagradost.cloudstream3.prereleasf",
@@ -445,6 +418,32 @@
                      "updated":  "2026-12-06"
                  },
                  {
+                     "id":  "com.community.mbox.tv",
+                     "name":  "MovieBoxTV",
+                     "packageName":  "com.community.mbox.tv",
+                     "developer":  "",
+                     "version":  "1.1.10.0901.03",
+                     "versionCode":  50040016,
+                     "category":  "Lainnya",
+                     "platform":  "universal",
+                     "featured":  false,
+                     "shortDescription":  "APK siap dipasang dari server toko.",
+                     "description":  "Diimpor otomatis dari file APK (versi 1.1.10.0901.03, version code 50040016).",
+                     "whatsNew":  "",
+                     "icon":  "",
+                     "banner":  "",
+                     "screenshots":  [
+
+                                     ],
+                     "apkUrls":  [
+                                     "https://github.com/siregarifan/regtv-appstore/releases/download/katalog/MovieBox_TV_Premium_v1.1.10.0901.03.apk"
+                                 ],
+                     "sizeBytes":  41745780,
+                     "rating":  0,
+                     "downloads":  "",
+                     "updated":  "2026-12-07"
+                 },
+                 {
                      "id":  "com.example.tvstreamindonesia",
                      "name":  "TvstreamIndonesia",
                      "packageName":  "com.example.tvstreamindonesia",
@@ -463,12 +462,12 @@
 
                                      ],
                      "apkUrls":  [
-                                     "https://github.com/siregarifan/regtv-appstore/releases/download/katalog/TVSTREAM_INDONESIA_versi_6_terbaru_(SFILE.MOBI).apk"
+                                     "https://github.com/siregarifan/regtv-appstore/releases/download/katalog/TV_STREAM_INDONESIA_versi_6_terbaru_(SFILE.MOBI).apk"
                                  ],
                      "sizeBytes":  16915398,
                      "rating":  0,
                      "downloads":  "",
-                     "updated":  "2026-12-06"
+                     "updated":  "2026-12-07"
                  }
              ]
 }
