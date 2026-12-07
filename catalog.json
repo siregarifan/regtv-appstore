@@ -158,6 +158,32 @@
                      "updated":  "2026-12-04"
                  },
                  {
+                     "id":  "com.bayustecu.stecustream",
+                     "name":  "CloudStream MOD V5: AP",
+                     "packageName":  "com.bayustecu.stecustream",
+                     "developer":  "",
+                     "version":  "4.8.0",
+                     "versionCode":  68,
+                     "category":  "Lainnya",
+                     "platform":  "universal",
+                     "featured":  false,
+                     "shortDescription":  "APK siap dipasang dari server toko.",
+                     "description":  "Diimpor otomatis dari file APK (versi 4.8.0, version code 68).",
+                     "whatsNew":  "",
+                     "icon":  "",
+                     "banner":  "",
+                     "screenshots":  [
+
+                                     ],
+                     "apkUrls":  [
+                                     "https://github.com/siregarifan/regtv-appstore/releases/download/katalog/CloudStream-MOD-v5-AP-4.8.0.apk"
+                                 ],
+                     "sizeBytes":  80649523,
+                     "rating":  0,
+                     "downloads":  "",
+                     "updated":  "2026-12-07"
+                 },
+                 {
                      "id":  "bayustecu.gvision.v3",
                      "name":  "Gvision TV V3",
                      "packageName":  "bayustecu.gvision.v3",
@@ -202,12 +228,12 @@
 
                                      ],
                      "apkUrls":  [
-                                     "https://github.com/siregarifan/regtv-appstore/releases/download/katalog/ionTV_V1.1.11_(SFILE.MOBI).apk"
+                                     "https://github.com/siregarifan/regtv-appstore/releases/download/katalog/ion-tv-new-no-ads-v1.1.14.apk"
                                  ],
-                     "sizeBytes":  18717263,
+                     "sizeBytes":  9579447,
                      "rating":  0,
                      "downloads":  "",
-                     "updated":  "2026-12-07"
+                     "updated":  "2026-12-04"
                  },
                  {
                      "id":  "film.oneforall",
@@ -234,6 +260,32 @@
                      "rating":  0,
                      "downloads":  "",
                      "updated":  "2026-12-04"
+                 },
+                 {
+                     "id":  "com.community.mbox.tv",
+                     "name":  "MovieBoxTV",
+                     "packageName":  "com.community.mbox.tv",
+                     "developer":  "",
+                     "version":  "1.1.10.0901.03",
+                     "versionCode":  50040016,
+                     "category":  "Lainnya",
+                     "platform":  "universal",
+                     "featured":  false,
+                     "shortDescription":  "APK siap dipasang dari server toko.",
+                     "description":  "Diimpor otomatis dari file APK (versi 1.1.10.0901.03, version code 50040016).",
+                     "whatsNew":  "",
+                     "icon":  "",
+                     "banner":  "",
+                     "screenshots":  [
+
+                                     ],
+                     "apkUrls":  [
+                                     "https://github.com/siregarifan/regtv-appstore/releases/download/katalog/MovieBoxTV-v1.1.10.0901.03.apk"
+                                 ],
+                     "sizeBytes":  41745780,
+                     "rating":  0,
+                     "downloads":  "",
+                     "updated":  "2026-12-07"
                  },
                  {
                      "id":  "com.rblive.app",
@@ -314,6 +366,32 @@
                      "updated":  "2026-12-04"
                  },
                  {
+                     "id":  "com.example.tvstreamindonesia",
+                     "name":  "TvstreamIndonesia",
+                     "packageName":  "com.example.tvstreamindonesia",
+                     "developer":  "",
+                     "version":  "5.5",
+                     "versionCode":  55,
+                     "category":  "Lainnya",
+                     "platform":  "universal",
+                     "featured":  false,
+                     "shortDescription":  "APK siap dipasang dari server toko.",
+                     "description":  "Diimpor otomatis dari file APK (versi 5.5, version code 55).",
+                     "whatsNew":  "",
+                     "icon":  "",
+                     "banner":  "",
+                     "screenshots":  [
+
+                                     ],
+                     "apkUrls":  [
+                                     "https://github.com/siregarifan/regtv-appstore/releases/download/katalog/TVStreamIndonesia-v5.5.apk"
+                                 ],
+                     "sizeBytes":  16915398,
+                     "rating":  0,
+                     "downloads":  "",
+                     "updated":  "2026-12-07"
+                 },
+                 {
                      "id":  "com.aistudio.cinepulse.kxmrvq",
                      "name":  "Cinedor",
                      "packageName":  "com.aistudio.cinepulse.kxmrvq",
@@ -363,7 +441,7 @@
                      "sizeBytes":  145796113,
                      "rating":  0,
                      "downloads":  "",
-                     "updated":  "2026-12-06"
+                     "updated":  "2026-12-07"
                  },
                  {
                      "id":  "com.android.youtube.premium",
@@ -389,7 +467,7 @@
                      "sizeBytes":  144000517,
                      "rating":  0,
                      "downloads":  "",
-                     "updated":  "2026-12-06"
+                     "updated":  "2026-12-07"
                  },
                  {
                      "id":  "com.adixtream.app",
@@ -410,7 +488,7 @@
 
                                      ],
                      "apkUrls":  [
-                                     "https://github.com/siregarifan/regtv-appstore/releases/download/katalog/AdiXtream_MOD_V4.8.5_Film_movie_(SFILE.MOBI).apk"
+                                     "https://github.com/siregarifan/regtv-appstore/releases/download/katalog/AdiXtream-MOD-v4.8.5.apk"
                                  ],
                      "sizeBytes":  81529638,
                      "rating":  0,
@@ -418,60 +496,8 @@
                      "updated":  "2026-12-07"
                  },
                  {
-                     "id":  "com.community.mbox.tv",
-                     "name":  "MovieBoxTV",
-                     "packageName":  "com.community.mbox.tv",
-                     "developer":  "",
-                     "version":  "1.1.10.0901.03",
-                     "versionCode":  50040016,
-                     "category":  "Lainnya",
-                     "platform":  "universal",
-                     "featured":  false,
-                     "shortDescription":  "APK siap dipasang dari server toko.",
-                     "description":  "Diimpor otomatis dari file APK (versi 1.1.10.0901.03, version code 50040016).",
-                     "whatsNew":  "",
-                     "icon":  "",
-                     "banner":  "",
-                     "screenshots":  [
-
-                                     ],
-                     "apkUrls":  [
-                                     "https://github.com/siregarifan/regtv-appstore/releases/download/katalog/MovieBoxTV-v1.1.10.0901.03.apk"
-                                 ],
-                     "sizeBytes":  41745780,
-                     "rating":  0,
-                     "downloads":  "",
-                     "updated":  "2026-12-07"
-                 },
-                 {
-                     "id":  "com.example.tvstreamindonesia",
-                     "name":  "TvstreamIndonesia",
-                     "packageName":  "com.example.tvstreamindonesia",
-                     "developer":  "",
-                     "version":  "5.5",
-                     "versionCode":  55,
-                     "category":  "Lainnya",
-                     "platform":  "universal",
-                     "featured":  false,
-                     "shortDescription":  "APK siap dipasang dari server toko.",
-                     "description":  "Diimpor otomatis dari file APK (versi 5.5, version code 55).",
-                     "whatsNew":  "",
-                     "icon":  "",
-                     "banner":  "",
-                     "screenshots":  [
-
-                                     ],
-                     "apkUrls":  [
-                                     "https://github.com/siregarifan/regtv-appstore/releases/download/katalog/TVStreamIndonesia-v5.5.apk"
-                                 ],
-                     "sizeBytes":  16915398,
-                     "rating":  0,
-                     "downloads":  "",
-                     "updated":  "2026-12-07"
-                 },
-                 {
                      "id":  "com.lense.loame",
-                     "name":  "LOKTV",
+                     "name":  "LOKTV Premium",
                      "packageName":  "com.lense.loame",
                      "developer":  "",
                      "version":  "1.9.1",
@@ -488,7 +514,7 @@
 
                                      ],
                      "apkUrls":  [
-                                     "https://github.com/siregarifan/regtv-appstore/releases/download/katalog/LOKTV_PREMIUM_(SFILE.MOBI).apk"
+                                     "https://github.com/siregarifan/regtv-appstore/releases/download/katalog/LOKTV-Premium.apk"
                                  ],
                      "sizeBytes":  107951237,
                      "rating":  0,
@@ -514,7 +540,7 @@
 
                                      ],
                      "apkUrls":  [
-                                     "https://github.com/siregarifan/regtv-appstore/releases/download/katalog/TV_GEULIS_PISAN_REV_4.0.1_TERBARU_SIARAN_DIGITAL_NASIONAL_LIVE_SEPAKBOLA_APK_KHUSUS_STB_ANDROID_TV_(SFILE.MOBI).apk"
+                                     "https://github.com/siregarifan/regtv-appstore/releases/download/katalog/GeulisTV-Rev-4.0.1.apk"
                                  ],
                      "sizeBytes":  6146197,
                      "rating":  0,
