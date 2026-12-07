@@ -546,6 +546,32 @@
                      "rating":  0,
                      "downloads":  "",
                      "updated":  "2026-12-07"
+                 },
+                 {
+                     "id":  "com.uptodown",
+                     "name":  "Uptodown App Store",
+                     "packageName":  "com.uptodown",
+                     "developer":  "",
+                     "version":  "7.47",
+                     "versionCode":  747,
+                     "category":  "Lainnya",
+                     "platform":  "universal",
+                     "featured":  false,
+                     "shortDescription":  "APK siap dipasang dari server toko.",
+                     "description":  "Diimpor otomatis dari file APK (versi 7.47, version code 747).",
+                     "whatsNew":  "",
+                     "icon":  "",
+                     "banner":  "",
+                     "screenshots":  [
+
+                                     ],
+                     "apkUrls":  [
+                                     "https://github.com/siregarifan/regtv-appstore/releases/download/katalog/downloader.apk"
+                                 ],
+                     "sizeBytes":  15772969,
+                     "rating":  0,
+                     "downloads":  "",
+                     "updated":  "2026-12-08"
                  }
              ]
 }
