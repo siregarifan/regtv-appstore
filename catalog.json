@@ -572,6 +572,84 @@
                      "rating":  0,
                      "downloads":  "",
                      "updated":  "2026-12-08"
+                 },
+                 {
+                     "id":  "com.lagradost.cloudstream3.prerelease.cloned",
+                     "name":  "CloudStreamXR",
+                     "packageName":  "com.lagradost.cloudstream3.prerelease.cloned",
+                     "developer":  "",
+                     "version":  "4.8.0-PRE",
+                     "versionCode":  129807212,
+                     "category":  "Lainnya",
+                     "platform":  "universal",
+                     "featured":  false,
+                     "shortDescription":  "APK siap dipasang dari server toko.",
+                     "description":  "Diimpor otomatis dari file APK (versi 4.8.0-PRE, version code 129807212).",
+                     "whatsNew":  "",
+                     "icon":  "",
+                     "banner":  "",
+                     "screenshots":  [
+
+                                     ],
+                     "apkUrls":  [
+                                     "https://github.com/siregarifan/regtv-appstore/releases/download/katalog/cloudstreamxr-mod-v4.8.0-pre.apk"
+                                 ],
+                     "sizeBytes":  76352972,
+                     "rating":  0,
+                     "downloads":  "",
+                     "updated":  "2026-12-08"
+                 },
+                 {
+                     "id":  "com.kotakawan.app",
+                     "name":  "KotakAwan",
+                     "packageName":  "com.kotakawan.app",
+                     "developer":  "",
+                     "version":  "1.0.0",
+                     "versionCode":  1,
+                     "category":  "Lainnya",
+                     "platform":  "universal",
+                     "featured":  false,
+                     "shortDescription":  "APK siap dipasang dari server toko.",
+                     "description":  "Diimpor otomatis dari file APK (versi 1.0.0, version code 1).",
+                     "whatsNew":  "",
+                     "icon":  "",
+                     "banner":  "",
+                     "screenshots":  [
+
+                                     ],
+                     "apkUrls":  [
+                                     "https://github.com/siregarifan/regtv-appstore/releases/download/katalog/kotakawan-film-movie-v1.0.0.apk"
+                                 ],
+                     "sizeBytes":  15572440,
+                     "rating":  0,
+                     "downloads":  "",
+                     "updated":  "2026-12-08"
+                 },
+                 {
+                     "id":  "org.clipbox.player",
+                     "name":  "ClipBox",
+                     "packageName":  "org.clipbox.player",
+                     "developer":  "",
+                     "version":  "1.6.3.2",
+                     "versionCode":  1632,
+                     "category":  "Lainnya",
+                     "platform":  "universal",
+                     "featured":  false,
+                     "shortDescription":  "APK siap dipasang dari server toko.",
+                     "description":  "Diimpor otomatis dari file APK (versi 1.6.3.2, version code 1632).",
+                     "whatsNew":  "",
+                     "icon":  "",
+                     "banner":  "",
+                     "screenshots":  [
+
+                                     ],
+                     "apkUrls":  [
+                                     "https://github.com/siregarifan/regtv-appstore/releases/download/katalog/clipbox-film-movie-v1.6.3.2.apk"
+                                 ],
+                     "sizeBytes":  35770014,
+                     "rating":  0,
+                     "downloads":  "",
+                     "updated":  "2026-12-08"
                  }
              ]
 }
