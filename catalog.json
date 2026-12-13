@@ -32,8 +32,8 @@
                      "name":  "Aura TV",
                      "packageName":  "com.luthpunk.aurastream",
                      "developer":  "",
-                     "version":  "1.2.7",
-                     "versionCode":  99,
+                     "version":  "1.2.8",
+                     "versionCode":  114,
                      "category":  "Lainnya",
                      "platform":  "universal",
                      "featured":  true,
@@ -46,12 +46,12 @@
 
                                      ],
                      "apkUrls":  [
-                                     "https://github.com/siregarifan/regtv-appstore/releases/download/katalog/aura-tv-v1.2.7-terbaru.apk"
+                                     "https://github.com/siregarifan/regtv-appstore/releases/download/katalog/aura-tv_v1.2.8.apk"
                                  ],
-                     "sizeBytes":  7547241,
+                     "sizeBytes":  7612978,
                      "rating":  0,
                      "downloads":  "",
-                     "updated":  "2026-12-04"
+                     "updated":  "2026-12-13"
                  },
                  {
                      "id":  "com.fornax.vortex",
@@ -228,12 +228,12 @@
 
                                      ],
                      "apkUrls":  [
-                                     "https://github.com/siregarifan/regtv-appstore/releases/download/katalog/ion-tv-new-no-ads-v1.1.14.apk"
+                                     "https://github.com/siregarifan/regtv-appstore/releases/download/katalog/ion-1.2.10-update.apk"
                                  ],
                      "sizeBytes":  9579447,
                      "rating":  0,
                      "downloads":  "",
-                     "updated":  "2026-12-04"
+                     "updated":  "2026-12-13"
                  },
                  {
                      "id":  "film.oneforall",
@@ -650,6 +650,32 @@
                      "rating":  0,
                      "downloads":  "",
                      "updated":  "2026-12-08"
+                 },
+                 {
+                     "id":  "com.rblive.tv",
+                     "name":  "RBTV+(TV)",
+                     "packageName":  "com.rblive.tv",
+                     "developer":  "",
+                     "version":  "3.0.324",
+                     "versionCode":  324,
+                     "category":  "Lainnya",
+                     "platform":  "universal",
+                     "featured":  false,
+                     "shortDescription":  "APK siap dipasang dari server toko.",
+                     "description":  "Diimpor otomatis dari file APK (versi 3.0.324, version code 324).",
+                     "whatsNew":  "",
+                     "icon":  "https://raw.githubusercontent.com/siregarifan/regtv-appstore/main/images/com.rblive.tv-icon.png",
+                     "banner":  "",
+                     "screenshots":  [
+
+                                     ],
+                     "apkUrls":  [
+                                     "https://github.com/siregarifan/regtv-appstore/releases/download/katalog/RBTV%2B_TV_3.0.324_com.rblive.tv_.apk"
+                                 ],
+                     "sizeBytes":  15477889,
+                     "rating":  0,
+                     "downloads":  "",
+                     "updated":  "2026-12-13"
                  }
              ]
 }
