@@ -210,32 +210,6 @@
                      "updated":  "2026-12-04"
                  },
                  {
-                     "id":  "com.ion.tv",
-                     "name":  "ion tv",
-                     "packageName":  "com.ion.tv",
-                     "developer":  "",
-                     "version":  "1.1.11",
-                     "versionCode":  22,
-                     "category":  "Lainnya",
-                     "platform":  "universal",
-                     "featured":  false,
-                     "shortDescription":  "APK siap dipasang dari server toko.",
-                     "description":  "Diimpor otomatis dari file APK (versi 1.1.11, version code 22).",
-                     "whatsNew":  "",
-                     "icon":  "",
-                     "banner":  "",
-                     "screenshots":  [
-
-                                     ],
-                     "apkUrls":  [
-                                     "https://github.com/siregarifan/regtv-appstore/releases/download/katalog/ion-1.2.10-update.apk"
-                                 ],
-                     "sizeBytes":  9579447,
-                     "rating":  0,
-                     "downloads":  "",
-                     "updated":  "2026-12-13"
-                 },
-                 {
                      "id":  "film.oneforall",
                      "name":  "FILM ONE FOR ALL",
                      "packageName":  "film.oneforall",
@@ -673,6 +647,32 @@
                                      "https://github.com/siregarifan/regtv-appstore/releases/download/katalog/RBTV%2B_TV_3.0.324_com.rblive.tv_.apk"
                                  ],
                      "sizeBytes":  15477889,
+                     "rating":  0,
+                     "downloads":  "",
+                     "updated":  "2026-12-13"
+                 },
+                 {
+                     "id":  "com.ion.tv",
+                     "name":  "ion tv",
+                     "packageName":  "com.ion.tv",
+                     "developer":  "",
+                     "version":  "1.1.11",
+                     "versionCode":  22,
+                     "category":  "Lainnya",
+                     "platform":  "universal",
+                     "featured":  false,
+                     "shortDescription":  "APK siap dipasang dari server toko.",
+                     "description":  "Diimpor otomatis dari file APK (versi 1.1.11, version code 22).",
+                     "whatsNew":  "",
+                     "icon":  "",
+                     "banner":  "",
+                     "screenshots":  [
+
+                                     ],
+                     "apkUrls":  [
+                                     "https://github.com/siregarifan/regtv-appstore/releases/download/katalog/ion-1.2.10-update.apk"
+                                 ],
+                     "sizeBytes":  9579447,
                      "rating":  0,
                      "downloads":  "",
                      "updated":  "2026-12-13"
