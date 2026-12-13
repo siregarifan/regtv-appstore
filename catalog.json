@@ -46,7 +46,7 @@
 
                                      ],
                      "apkUrls":  [
-                                     "https://github.com/siregarifan/regtv-appstore/releases/download/katalog/aura-tv_v1.2.8.apk"
+                                     "https://github.com/siregarifan/regtv-appstore/releases/download/katalog/Auratvupdate1.2.9_SFILE.MOBI_.apk"
                                  ],
                      "sizeBytes":  7612978,
                      "rating":  0,
@@ -673,6 +673,32 @@
                                      "https://github.com/siregarifan/regtv-appstore/releases/download/katalog/ion-1.2.10-update.apk"
                                  ],
                      "sizeBytes":  9579447,
+                     "rating":  0,
+                     "downloads":  "",
+                     "updated":  "2026-12-13"
+                 },
+                 {
+                     "id":  "com.pro.cricztv",
+                     "name":  "CricZ TV",
+                     "packageName":  "com.pro.cricztv",
+                     "developer":  "",
+                     "version":  "7.4",
+                     "versionCode":  11,
+                     "category":  "Lainnya",
+                     "platform":  "universal",
+                     "featured":  false,
+                     "shortDescription":  "APK siap dipasang dari server toko.",
+                     "description":  "Diimpor otomatis dari file APK (versi 7.4, version code 11).",
+                     "whatsNew":  "",
+                     "icon":  "",
+                     "banner":  "",
+                     "screenshots":  [
+
+                                     ],
+                     "apkUrls":  [
+                                     "https://github.com/siregarifan/regtv-appstore/releases/download/katalog/CricZ_TV_MOD_v7.4_Sport_dn_TV_SFILE.MOBI_.apk"
+                                 ],
+                     "sizeBytes":  14758259,
                      "rating":  0,
                      "downloads":  "",
                      "updated":  "2026-12-13"
