@@ -696,12 +696,12 @@
 
                                      ],
                      "apkUrls":  [
-                                     "https://github.com/siregarifan/regtv-appstore/releases/download/katalog/ion-tv-new-no-ads-v1.1.14.apk"
+                                     "https://github.com/siregarifan/regtv-appstore/releases/download/katalog/ion-tv-plus-v1.1.11-b22-mod.apk"
                                  ],
                      "sizeBytes":  9579447,
                      "rating":  0,
                      "downloads":  "",
-                     "updated":  "2026-12-14"
+                     "updated":  "2026-12-20"
                  },
                  {
                      "id":  "com.geruax.remote",
@@ -753,7 +753,7 @@
                      "sizeBytes":  51895609,
                      "rating":  0,
                      "downloads":  "",
-                     "updated":  "2026-12-16"
+                     "updated":  "2026-12-20"
                  },
                  {
                      "id":  "com.genztv.app",
@@ -832,6 +832,58 @@
                      "rating":  0,
                      "downloads":  "",
                      "updated":  "2026-12-16"
+                 },
+                 {
+                     "id":  "com.aistudio.cinepulse.tv",
+                     "name":  "Cinedor TV",
+                     "packageName":  "com.aistudio.cinepulse.tv",
+                     "developer":  "",
+                     "version":  "1.0.54",
+                     "versionCode":  54,
+                     "category":  "Lainnya",
+                     "platform":  "universal",
+                     "featured":  false,
+                     "shortDescription":  "APK siap dipasang dari server toko.",
+                     "description":  "Diimpor otomatis dari file APK (versi 1.0.54, version code 54).",
+                     "whatsNew":  "",
+                     "icon":  "",
+                     "banner":  "",
+                     "screenshots":  [
+
+                                     ],
+                     "apkUrls":  [
+                                     "https://github.com/siregarifan/regtv-appstore/releases/download/katalog/cinedor-tv-1.0.5.4-i-4kmoviei-vip-noads-i-premium-access.apk"
+                                 ],
+                     "sizeBytes":  3162316,
+                     "rating":  0,
+                     "downloads":  "",
+                     "updated":  "2026-12-20"
+                 },
+                 {
+                     "id":  "com.internet.tvbrowser",
+                     "name":  "BROWSER",
+                     "packageName":  "com.internet.tvbrowser",
+                     "developer":  "",
+                     "version":  "2.16.0",
+                     "versionCode":  471,
+                     "category":  "Lainnya",
+                     "platform":  "universal",
+                     "featured":  false,
+                     "shortDescription":  "APK siap dipasang dari server toko.",
+                     "description":  "Diimpor otomatis dari file APK (versi 2.16.0, version code 471).",
+                     "whatsNew":  "",
+                     "icon":  "https://raw.githubusercontent.com/siregarifan/regtv-appstore/main/images/com.internet.tvbrowser-icon.png",
+                     "banner":  "",
+                     "screenshots":  [
+
+                                     ],
+                     "apkUrls":  [
+                                     "https://github.com/siregarifan/regtv-appstore/releases/download/katalog/browser-2.16.0.apk"
+                                 ],
+                     "sizeBytes":  40731431,
+                     "rating":  0,
+                     "downloads":  "",
+                     "updated":  "2026-12-20"
                  }
              ]
 }
