@@ -266,8 +266,8 @@
                      "name":  "RBTV+",
                      "packageName":  "com.rblive.app",
                      "developer":  "",
-                     "version":  "3.0.324",
-                     "versionCode":  324,
+                     "version":  "3.0.325",
+                     "versionCode":  325,
                      "category":  "Lainnya",
                      "platform":  "universal",
                      "featured":  false,
@@ -280,12 +280,12 @@
 
                                      ],
                      "apkUrls":  [
-                                     "https://github.com/siregarifan/regtv-appstore/releases/download/katalog/RBTV-Plus-3.0.324.apk"
+                                     "https://github.com/siregarifan/regtv-appstore/releases/download/katalog/rbtv-3.0.325.apk"
                                  ],
-                     "sizeBytes":  15477851,
+                     "sizeBytes":  15887699,
                      "rating":  0,
                      "downloads":  "",
-                     "updated":  "2026-12-04"
+                     "updated":  "2026-12-29"
                  },
                  {
                      "id":  "org.streaming.lk21official",
