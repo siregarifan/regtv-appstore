@@ -32,8 +32,8 @@
                      "name":  "Aura TV",
                      "packageName":  "com.luthpunk.aurastream",
                      "developer":  "",
-                     "version":  "1.2.8",
-                     "versionCode":  114,
+                     "version":  "1.2.9",
+                     "versionCode":  115,
                      "category":  "Lainnya",
                      "platform":  "universal",
                      "featured":  true,
@@ -46,12 +46,12 @@
 
                                      ],
                      "apkUrls":  [
-                                     "https://github.com/siregarifan/regtv-appstore/releases/download/katalog/Auratvupdate1.2.9_SFILE.MOBI_.apk"
+                                     "https://github.com/siregarifan/regtv-appstore/releases/download/katalog/AuraTV_Premium_v1.2.9_TERBARU_SFILE.MOBI_.apk"
                                  ],
-                     "sizeBytes":  7612978,
+                     "sizeBytes":  7600192,
                      "rating":  0,
                      "downloads":  "",
-                     "updated":  "2026-12-13"
+                     "updated":  "2026-12-29"
                  },
                  {
                      "id":  "com.fornax.vortex",
@@ -540,12 +540,12 @@
 
                                      ],
                      "apkUrls":  [
-                                     "https://github.com/siregarifan/regtv-appstore/releases/download/katalog/downloader.apk"
+                                     "https://github.com/siregarifan/regtv-appstore/releases/download/katalog/uptodown-com.esaba.downloader_1_.apk"
                                  ],
                      "sizeBytes":  15772969,
                      "rating":  0,
                      "downloads":  "",
-                     "updated":  "2026-12-08"
+                     "updated":  "2026-12-29"
                  },
                  {
                      "id":  "com.lagradost.cloudstream3.prerelease.cloned",
@@ -578,8 +578,8 @@
                      "name":  "KotakAwan",
                      "packageName":  "com.kotakawan.app",
                      "developer":  "",
-                     "version":  "1.0.0",
-                     "versionCode":  1,
+                     "version":  "1.0.3",
+                     "versionCode":  4,
                      "category":  "Lainnya",
                      "platform":  "universal",
                      "featured":  false,
@@ -592,12 +592,12 @@
 
                                      ],
                      "apkUrls":  [
-                                     "https://github.com/siregarifan/regtv-appstore/releases/download/katalog/kotakawan-film-movie-v1.0.0.apk"
+                                     "https://github.com/siregarifan/regtv-appstore/releases/download/katalog/KotakAwan_v1.0.3_I_Terbaru_I_NoAds_I_Film_Lengkap_FHD_I_Mirip_MovieBoxTV_I_Support_Remote_I_Subtitle_Indonesia_I_Apk28d_SFILE.MOBI_.apk"
                                  ],
-                     "sizeBytes":  15572440,
+                     "sizeBytes":  15826078,
                      "rating":  0,
                      "downloads":  "",
-                     "updated":  "2026-12-08"
+                     "updated":  "2026-12-29"
                  },
                  {
                      "id":  "org.clipbox.player",
@@ -675,15 +675,15 @@
                      "sizeBytes":  14758259,
                      "rating":  0,
                      "downloads":  "",
-                     "updated":  "2026-12-13"
+                     "updated":  "2026-12-29"
                  },
                  {
                      "id":  "com.ion.tv",
                      "name":  "ion tv",
                      "packageName":  "com.ion.tv",
                      "developer":  "",
-                     "version":  "1.1.11",
-                     "versionCode":  22,
+                     "version":  "1.1.14",
+                     "versionCode":  25,
                      "category":  "Lainnya",
                      "platform":  "universal",
                      "featured":  false,
@@ -696,12 +696,12 @@
 
                                      ],
                      "apkUrls":  [
-                                     "https://github.com/siregarifan/regtv-appstore/releases/download/katalog/ion-tv-plus-v1.1.11-b22-mod.apk"
+                                     "https://github.com/siregarifan/regtv-appstore/releases/download/katalog/iontvversi1.1.14.apk"
                                  ],
-                     "sizeBytes":  9579447,
+                     "sizeBytes":  8212752,
                      "rating":  0,
                      "downloads":  "",
-                     "updated":  "2026-12-20"
+                     "updated":  "2026-12-29"
                  },
                  {
                      "id":  "com.geruax.remote",
@@ -884,6 +884,188 @@
                      "rating":  0,
                      "downloads":  "",
                      "updated":  "2026-12-20"
+                 },
+                 {
+                     "id":  "com.orionstream.app",
+                     "name":  "OrionStream",
+                     "packageName":  "com.orionstream.app",
+                     "developer":  "",
+                     "version":  "1.1.4",
+                     "versionCode":  29112026,
+                     "category":  "Lainnya",
+                     "platform":  "universal",
+                     "featured":  false,
+                     "shortDescription":  "APK siap dipasang dari server toko.",
+                     "description":  "Diimpor otomatis dari file APK (versi 1.1.4, version code 29112026).",
+                     "whatsNew":  "",
+                     "icon":  "",
+                     "banner":  "",
+                     "screenshots":  [
+
+                                     ],
+                     "apkUrls":  [
+                                     "https://github.com/siregarifan/regtv-appstore/releases/download/katalog/OrionStream_ID_Movie_v1.1.4_Mod_by_Andro27ID_SFILE.MOBI_.apk"
+                                 ],
+                     "sizeBytes":  14742704,
+                     "rating":  0,
+                     "downloads":  "",
+                     "updated":  "2026-12-29"
+                 },
+                 {
+                     "id":  "id.ruangtonton.app.tv",
+                     "name":  "Nobargasi TV",
+                     "packageName":  "id.ruangtonton.app.tv",
+                     "developer":  "",
+                     "version":  "1.29-tv",
+                     "versionCode":  30,
+                     "category":  "Lainnya",
+                     "platform":  "universal",
+                     "featured":  false,
+                     "shortDescription":  "APK siap dipasang dari server toko.",
+                     "description":  "Diimpor otomatis dari file APK (versi 1.29-tv, version code 30).",
+                     "whatsNew":  "",
+                     "icon":  "",
+                     "banner":  "",
+                     "screenshots":  [
+
+                                     ],
+                     "apkUrls":  [
+                                     "https://github.com/siregarifan/regtv-appstore/releases/download/katalog/Nobargasi_TV_1.29-tv_I_Terbaru_I_NoAds_I_Film_Lengkap_FHD_I_Mirip_MovieBoxTV_I_Support_Remote_I_Subtitle_Indonesia_I_Apk29d_SFILE.MOBI_.apk"
+                                 ],
+                     "sizeBytes":  1640640,
+                     "rating":  0,
+                     "downloads":  "",
+                     "updated":  "2026-12-29"
+                 },
+                 {
+                     "id":  "pt.mencaricinta.sejati",
+                     "name":  "LesehanTV v2",
+                     "packageName":  "pt.mencaricinta.sejati",
+                     "developer":  "",
+                     "version":  "1.0.0",
+                     "versionCode":  1,
+                     "category":  "Lainnya",
+                     "platform":  "universal",
+                     "featured":  false,
+                     "shortDescription":  "APK siap dipasang dari server toko.",
+                     "description":  "Diimpor otomatis dari file APK (versi 1.0.0, version code 1).",
+                     "whatsNew":  "",
+                     "icon":  "https://raw.githubusercontent.com/siregarifan/regtv-appstore/main/images/pt.mencaricinta.sejati-icon.jpg",
+                     "banner":  "",
+                     "screenshots":  [
+
+                                     ],
+                     "apkUrls":  [
+                                     "https://github.com/siregarifan/regtv-appstore/releases/download/katalog/LesehanTV_v1.0.0_zenith_SFILE.MOBI_.apk"
+                                 ],
+                     "sizeBytes":  16824329,
+                     "rating":  0,
+                     "downloads":  "",
+                     "updated":  "2026-12-29"
+                 },
+                 {
+                     "id":  "com.aistudio.onestream.kxmptv",
+                     "name":  "OneStream",
+                     "packageName":  "com.aistudio.onestream.kxmptv",
+                     "developer":  "",
+                     "version":  "4.5",
+                     "versionCode":  9,
+                     "category":  "Lainnya",
+                     "platform":  "universal",
+                     "featured":  false,
+                     "shortDescription":  "APK siap dipasang dari server toko.",
+                     "description":  "Diimpor otomatis dari file APK (versi 4.5, version code 9).",
+                     "whatsNew":  "",
+                     "icon":  "",
+                     "banner":  "",
+                     "screenshots":  [
+
+                                     ],
+                     "apkUrls":  [
+                                     "https://github.com/siregarifan/regtv-appstore/releases/download/katalog/OneStream_v4.4_Live_Sport_Premium_Update_Everytime_ByGUEST28D_SFILE.MOBI_.apk"
+                                 ],
+                     "sizeBytes":  4997115,
+                     "rating":  0,
+                     "downloads":  "",
+                     "updated":  "2026-12-29"
+                 },
+                 {
+                     "id":  "com.icnplay.id",
+                     "name":  "iCN Play",
+                     "packageName":  "com.icnplay.id",
+                     "developer":  "",
+                     "version":  "1.1",
+                     "versionCode":  17,
+                     "category":  "Lainnya",
+                     "platform":  "universal",
+                     "featured":  false,
+                     "shortDescription":  "APK siap dipasang dari server toko.",
+                     "description":  "Diimpor otomatis dari file APK (versi 1.1, version code 17).",
+                     "whatsNew":  "",
+                     "icon":  "https://raw.githubusercontent.com/siregarifan/regtv-appstore/main/images/com.icnplay.id-icon.png",
+                     "banner":  "",
+                     "screenshots":  [
+
+                                     ],
+                     "apkUrls":  [
+                                     "https://github.com/siregarifan/regtv-appstore/releases/download/katalog/iCN_PLAY_TV_v1.1_b17_I_Live_Bola_I_Siaran_Lokal_I_Mancanegara_I_Premium_I_27d_SFILE.MOBI_.apk"
+                                 ],
+                     "sizeBytes":  8391998,
+                     "rating":  0,
+                     "downloads":  "",
+                     "updated":  "2026-12-29"
+                 },
+                 {
+                     "id":  "com.leonynet.tvbox",
+                     "name":  "LIRANG TV Box",
+                     "packageName":  "com.leonynet.tvbox",
+                     "developer":  "",
+                     "version":  "1.2.8",
+                     "versionCode":  13,
+                     "category":  "Lainnya",
+                     "platform":  "universal",
+                     "featured":  false,
+                     "shortDescription":  "APK siap dipasang dari server toko.",
+                     "description":  "Diimpor otomatis dari file APK (versi 1.2.8, version code 13).",
+                     "whatsNew":  "",
+                     "icon":  "",
+                     "banner":  "",
+                     "screenshots":  [
+
+                                     ],
+                     "apkUrls":  [
+                                     "https://github.com/siregarifan/regtv-appstore/releases/download/katalog/LIRANGTV-Android_TV_v1.2.8_Terbaru_I_Liga_1_I_Liga_2_I_Liga_Eropa_I_MotoGP_I_Siaran_Nasional_I_Premium_I_Apk27d_SFILE.MOBI_.apk"
+                                 ],
+                     "sizeBytes":  4525867,
+                     "rating":  0,
+                     "downloads":  "",
+                     "updated":  "2026-12-29"
+                 },
+                 {
+                     "id":  "monyet.bit",
+                     "name":  "Monyet Bit",
+                     "packageName":  "monyet.bit",
+                     "developer":  "",
+                     "version":  "1.5",
+                     "versionCode":  5,
+                     "category":  "Lainnya",
+                     "platform":  "universal",
+                     "featured":  false,
+                     "shortDescription":  "APK siap dipasang dari server toko.",
+                     "description":  "Diimpor otomatis dari file APK (versi 1.5, version code 5).",
+                     "whatsNew":  "",
+                     "icon":  "https://raw.githubusercontent.com/siregarifan/regtv-appstore/main/images/monyet.bit-icon.png",
+                     "banner":  "",
+                     "screenshots":  [
+
+                                     ],
+                     "apkUrls":  [
+                                     "https://github.com/siregarifan/regtv-appstore/releases/download/katalog/BitTV_v5.1.5-monlite_TERBARU_I_Live_Bola_I_Siaran_Lokal_I_Luar_Negeri_I_Siaran_Premium_I_New_2026_I_Apk27d_SFILE.MOBI_.apk"
+                                 ],
+                     "sizeBytes":  9919127,
+                     "rating":  0,
+                     "downloads":  "",
+                     "updated":  "2026-12-29"
                  }
              ]
 }
