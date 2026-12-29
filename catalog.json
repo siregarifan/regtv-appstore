@@ -696,7 +696,7 @@
 
                                      ],
                      "apkUrls":  [
-                                     "https://github.com/siregarifan/regtv-appstore/releases/download/katalog/iontvversi1.1.14.apk"
+                                     "https://github.com/siregarifan/regtv-appstore/releases/download/katalog/ion_tv_1.1.14_UPDATE_SFILE.MOBI_.apk"
                                  ],
                      "sizeBytes":  8212752,
                      "rating":  0,
@@ -1063,6 +1063,58 @@
                                      "https://github.com/siregarifan/regtv-appstore/releases/download/katalog/BitTV_v5.1.5-monlite_TERBARU_I_Live_Bola_I_Siaran_Lokal_I_Luar_Negeri_I_Siaran_Premium_I_New_2026_I_Apk27d_SFILE.MOBI_.apk"
                                  ],
                      "sizeBytes":  9919127,
+                     "rating":  0,
+                     "downloads":  "",
+                     "updated":  "2026-12-29"
+                 },
+                 {
+                     "id":  "com.tivoratv.rama",
+                     "name":  "Tivora V1.4",
+                     "packageName":  "com.tivoratv.rama",
+                     "developer":  "",
+                     "version":  "1.4",
+                     "versionCode":  5,
+                     "category":  "Lainnya",
+                     "platform":  "universal",
+                     "featured":  false,
+                     "shortDescription":  "APK siap dipasang dari server toko.",
+                     "description":  "Diimpor otomatis dari file APK (versi 1.4, version code 5).",
+                     "whatsNew":  "",
+                     "icon":  "",
+                     "banner":  "",
+                     "screenshots":  [
+
+                                     ],
+                     "apkUrls":  [
+                                     "https://github.com/siregarifan/regtv-appstore/releases/download/katalog/TIVORA_V1.4_OFFICIAL_NEW_UPDATE_29_DES_26_SUPPORT_OS5_6_ByGUEST29D_SFILE.MOBI_.apk"
+                                 ],
+                     "sizeBytes":  17886983,
+                     "rating":  0,
+                     "downloads":  "",
+                     "updated":  "2026-12-29"
+                 },
+                 {
+                     "id":  "com.zylhdr.uwutv",
+                     "name":  "uwuTV",
+                     "packageName":  "com.zylhdr.uwutv",
+                     "developer":  "",
+                     "version":  "1.0.2",
+                     "versionCode":  10002,
+                     "category":  "Lainnya",
+                     "platform":  "universal",
+                     "featured":  false,
+                     "shortDescription":  "APK siap dipasang dari server toko.",
+                     "description":  "Diimpor otomatis dari file APK (versi 1.0.2, version code 10002).",
+                     "whatsNew":  "",
+                     "icon":  "",
+                     "banner":  "",
+                     "screenshots":  [
+
+                                     ],
+                     "apkUrls":  [
+                                     "https://github.com/siregarifan/regtv-appstore/releases/download/katalog/uwuTV_v1.0.2_SFILE.MOBI_.apk"
+                                 ],
+                     "sizeBytes":  3546399,
                      "rating":  0,
                      "downloads":  "",
                      "updated":  "2026-12-29"
